@@ -521,6 +521,14 @@ code {
   background: linear-gradient(90deg, var(--accent-blue), var(--accent-cyan));
 }
 
+.bar-fill-94 {
+  width: 94%;
+}
+
+.bar-fill-98 {
+  width: 98%;
+}
+
 /* =========================================================
    Casos de Uso (Cards Interativos)
    ========================================================= */
@@ -980,6 +988,55 @@ code {
 
 .footer-links a:hover {
   color: var(--accent-cyan);
+}
+
+/* =========================================================
+   Página 404
+   ========================================================= */
+.error-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 24px;
+}
+
+.error-card {
+  width: 100%;
+  max-width: 560px;
+  background: linear-gradient(180deg, rgba(15, 20, 30, 0.96), rgba(9, 12, 18, 0.98));
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card), var(--shadow-glow);
+  padding: 40px 32px;
+  text-align: center;
+}
+
+.error-code {
+  font-family: var(--font-mono);
+  font-size: clamp(3rem, 8vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 14px;
+}
+
+.error-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.error-desc {
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  margin-bottom: 28px;
+}
+
+.error-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 /* =========================================================
