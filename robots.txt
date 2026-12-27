@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ia-infra-devops.pages.dev/sitemap.xml
+Sitemap: https://ia-infra-devops.brunooliverdevops.workers.dev/sitemap.xml
