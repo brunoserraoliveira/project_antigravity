@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Descubra como a Inteligência Artificial está transformando operações de Infraestrutura, Cloud, AIOps, IaC, FinOps e DevSecOps." />
+  <title>IA aplicada à Infraestrutura e DevOps</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navegação -->
+  <header class="navbar" id="topo">
+    <div class="container nav-container">
+      <a href="#topo" class="brand" aria-label="Página inicial - IA Infra & DevOps">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+            <path d="M8 10l2.5 2L8 14"></path>
+            <path d="M13 14h3"></path>
+            <circle cx="17" cy="7" r="1.2" fill="currentColor" stroke="none"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">AI<span class="accent">Ops</span>.Infra</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navMenu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navegação principal">
+        <a href="#casos-de-uso" class="nav-link">Casos de Uso</a>
+        <a href="#simulador" class="nav-link">Simulador IA</a>
+        <a href="#boas-praticas" class="nav-link">Boas Práticas</a>
+        <a href="#simulador" class="btn btn-sm btn-outline">Testar Terminal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Operações Autônomas &amp; Engenharia Assistida por IA
+          </div>
+
+          <h1 class="hero-title">
+            IA transformando a operação de <span class="gradient-text">Infraestrutura e DevOps</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Reduza o tempo de resposta a incidentes, revise código IaC com precisão e antecipe gargalos em produção usando Inteligência Artificial integrada ao ciclo de vida da sua nuvem.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#casos-de-uso" class="btn btn-primary">
+              Explorar casos de uso
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#simulador" class="btn btn-secondary">
+              Abrir simulador de diagnóstico
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Indicadores de impacto">
+            <div class="metric">
+              <span class="metric-value">-65%</span>
+              <span class="metric-label">MTTR em incidentes críticos</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">24/7</span>
+              <span class="metric-label">Correlação contínua de logs</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">100%</span>
+              <span class="metric-label">Revisão assistida de IaC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="telemetry-card">
+            <div class="telemetry-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="telemetry-title">cluster-prod-sa-east-1 • ai-watcher</span>
+              <span class="status-pill status-ok">ONLINE</span>
+            </div>
+            <div class="telemetry-body">
+              <div class="telemetry-row">
+                <span class="mono-dim">[22:04:11]</span>
+                <span class="tag tag-cyan">AIOps</span>
+                <span>Baseline de latência estável (p99: 42ms)</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="mono-dim">[22:04:18]</span>
+                <span class="tag tag-amber">FinOps</span>
+                <span>3 volumes EBS ociosos detectados (-$184/mês)</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="mono-dim">[22:04:25]</span>
+                <span class="tag tag-blue">IaC</span>
+                <span>PR #412 validado: 0 drifts, políticas OPA OK</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="mono-dim">[22:04:31]</span>
+                <span class="tag tag-emerald">DevSecOps</span>
+                <span>Regra SG 0.0.0.0/0 bloqueada antes do apply</span>
+              </div>
+              <div class="telemetry-divider"></div>
+              <div class="telemetry-bars">
+                <div class="bar-item">
+                  <div class="bar-meta">
+                    <span>Sinal vs. Ruído de Alertas</span>
+                    <span class="accent">94% filtrado</span>
+                  </div>
+                  <div class="bar-track"><div class="bar-fill" style="width: 94%"></div></div>
+                </div>
+                <div class="bar-item">
+                  <div class="bar-meta">
+                    <span>Cobertura de Conformidade IaC</span>
+                    <span class="accent">98% conforme</span>
+                  </div>
+                  <div class="bar-track"><div class="bar-fill" style="width: 98%"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Casos de Uso -->
+    <section class="section" id="casos-de-uso">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Aplicações Práticas</span>
+          <h2 class="section-title">Onde a IA gera impacto real em Infra &amp; DevOps</h2>
+          <p class="section-subtitle">
+            Clique em qualquer card para inspecionar exemplos práticos, ferramentas comuns e o ganho operacional de cada disciplina.
+          </p>
+        </div>
+
+        <div class="use-cases-grid" id="useCasesGrid">
+          <!-- Card 1 -->
+          <article class="case-card is-active" data-case="aiops" tabindex="0" role="button" aria-expanded="true">
+            <div class="case-top">
+              <div class="case-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+              </div>
+              <span class="case-badge">Observabilidade</span>
+            </div>
+            <h3 class="case-title">AIOps e Detecção de Anomalias</h3>
+            <p class="case-desc">
+              Modelos estatísticos e de machine learning aprendem o comportamento sazonal da infraestrutura para alertar desvios reais antes da indisponibilidade.
+            </p>
+            <div class="case-details">
+              <div class="detail-box">
+                <span class="detail-label">Exemplo prático</span>
+                <p>Agrupa 120 alertas em cascata de um banco de dados em 1 único incidente raiz, evitando fadiga de plantão.</p>
+              </div>
+              <div class="case-tags">
+                <span>Prometheus</span>
+                <span>Grafana</span>
+                <span>OpenTelemetry</span>
+              </div>
+            </div>
+            <span class="case-toggle-hint" aria-hidden="true">Ocultar detalhes</span>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="case-card" data-case="iac" tabindex="0" role="button" aria-expanded="false">
+            <div class="case-top">
+              <div class="case-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                  <line x1="14" y1="4" x2="10" y2="20"></line>
+                </svg>
+              </div>
+              <span class="case-badge">Automação</span>
+            </div>
+            <h3 class="case-title">Geração e Revisão de IaC</h3>
+            <p class="case-desc">
+              Acelere a escrita de módulos Terraform e playbooks Ansible com revisão automatizada de boas práticas, tags obrigatórias e prevenção de drift.
+            </p>
+            <div class="case-details">
+              <div class="detail-box">
+                <span class="detail-label">Exemplo prático</span>
+                <p>Analisa o <code>terraform plan</code> no Pull Request e explica em linguagem clara quais recursos serão recriados com risco de downtime.</p>
+              </div>
+              <div class="case-tags">
+                <span>Terraform</span>
+                <span>Ansible</span>
+                <span>Pulumi</span>
+              </div>
+            </div>
+            <span class="case-toggle-hint" aria-hidden="true">Ver detalhes técnicos</span>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="case-card" data-case="logs" tabindex="0" role="button" aria-expanded="false">
+            <div class="case-top">
+              <div class="case-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="8" y1="13" x2="16" y2="13"></line>
+                  <line x1="8" y1="17" x2="13" y2="17"></line>
+                </svg>
+              </div>
+              <span class="case-badge">Incidentes</span>
+            </div>
+            <h3 class="case-title">Análise Inteligente de Logs</h3>
+            <p class="case-desc">
+              Correlacione stack traces, eventos do Kubernetes e métricas de sistema em segundos para apontar a causa raiz provável e gerar rascunhos de post-mortem.
+            </p>
+            <div class="case-details">
+              <div class="detail-box">
+                <span class="detail-label">Exemplo prático</span>
+                <p>Cruza logs de erro <code>OOMKilled</code> com o último deploy e sugere o ajuste exato de <code>resources.limits</code>.</p>
+              </div>
+              <div class="case-tags">
+                <span>Loki</span>
+                <span>Elasticsearch</span>
+                <span>Kubernetes</span>
+              </div>
+            </div>
+            <span class="case-toggle-hint" aria-hidden="true">Ver detalhes técnicos</span>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="case-card" data-case="finops" tabindex="0" role="button" aria-expanded="false">
+            <div class="case-top">
+              <div class="case-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="1" x2="12" y2="23"></line>
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                </svg>
+              </div>
+              <span class="case-badge">Cloud FinOps</span>
+            </div>
+            <h3 class="case-title">Otimização de Custos Cloud</h3>
+            <p class="case-desc">
+              Identifique instâncias superdimensionadas, recursos órfãos e oportunidades de Savings Plans ou Spot Instances com projeções baseadas no uso real.
+            </p>
+            <div class="case-details">
+              <div class="detail-box">
+                <span class="detail-label">Exemplo prático</span>
+                <p>Recomenda migrar workloads batch para instâncias Spot e ajustar autoscaling fora do horário comercial, reduzindo até 30% da fatura.</p>
+              </div>
+              <div class="case-tags">
+                <span>AWS</span>
+                <span>GCP</span>
+                <span>Azure</span>
+              </div>
+            </div>
+            <span class="case-toggle-hint" aria-hidden="true">Ver detalhes técnicos</span>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="case-card" data-case="devsecops" tabindex="0" role="button" aria-expanded="false">
+            <div class="case-top">
+              <div class="case-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="M9 12l2 2 4-4"></path>
+                </svg>
+              </div>
+              <span class="case-badge">Segurança</span>
+            </div>
+            <h3 class="case-title">Segurança e DevSecOps Automatizado</h3>
+            <p class="case-desc">
+              Detecte permissões excessivas (IAM), portas expostas e vulnerabilidades em imagens de contêiner com sugestões automáticas de correção no pipeline.
+            </p>
+            <div class="case-details">
+              <div class="detail-box">
+                <span class="detail-label">Exemplo prático</span>
+                <p>Sinaliza uma regra de firewall expondo a porta 22 para <code>0.0.0.0/0</code> e propõe a política de menor privilégio via bastion ou SSM.</p>
+              </div>
+              <div class="case-tags">
+                <span>Trivy</span>
+                <span>Checkov</span>
+                <span>OPA</span>
+              </div>
+            </div>
+            <span class="case-toggle-hint" aria-hidden="true">Ver detalhes técnicos</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Simulador Interativo -->
+    <section class="section section-alt" id="simulador">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Demonstração Interativa</span>
+          <h2 class="section-title">Simulador de Diagnóstico AIOps</h2>
+          <p class="section-subtitle">
+            Selecione um cenário operacional abaixo para ver como um assistente de IA analisa telemetria, identifica a causa raiz e sugere comandos de remediação.
+          </p>
+        </div>
+
+        <div class="simulator-layout">
+          <aside class="scenario-panel" aria-label="Cenários disponíveis">
+            <h3 class="scenario-panel-title">Escolha um cenário</h3>
+            <div class="scenario-list" role="tablist" aria-label="Lista de cenários de diagnóstico">
+              <button class="scenario-btn is-selected" data-scenario="k8s" role="tab" aria-selected="true">
+                <span class="scenario-indicator"></span>
+                <span class="scenario-info">
+                  <strong>Erro no Kubernetes CrashLoopBackOff</strong>
+                  <small>Pod reiniciando continuamente após deploy</small>
+                </span>
+              </button>
+
+              <button class="scenario-btn" data-scenario="cpu" role="tab" aria-selected="false">
+                <span class="scenario-indicator"></span>
+                <span class="scenario-info">
+                  <strong>Pico de CPU no servidor Linux</strong>
+                  <small>Load average elevado e lentidão na API</small>
+                </span>
+              </button>
+
+              <button class="scenario-btn" data-scenario="firewall" role="tab" aria-selected="false">
+                <span class="scenario-indicator"></span>
+                <span class="scenario-info">
+                  <strong>Revisão de regra de firewall</strong>
+                  <small>Auditoria DevSecOps em Security Group / Terraform</small>
+                </span>
+              </button>
+
+              <button class="scenario-btn" data-scenario="finops" role="tab" aria-selected="false">
+                <span class="scenario-indicator"></span>
+                <span class="scenario-info">
+                  <strong>Anomalia de custos Cloud (FinOps)</strong>
+                  <small>Aumento inesperado de 48% em tráfego NAT Gateway</small>
+                </span>
+              </button>
+            </div>
+
+            <div class="simulator-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+              <p>Simulação local em JavaScript puro. Os comandos exibidos representam fluxos reais de investigação SRE.</p>
+            </div>
+          </aside>
+
+          <div class="terminal-window" role="region" aria-label="Terminal de diagnóstico da IA">
+            <div class="terminal-header">
+              <div class="terminal-title-group">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="terminal-title" id="terminalTitle">aiops-cli — diagnóstico interativo</span>
+              </div>
+
+              <div class="terminal-controls">
+                <button class="term-btn" id="btnReplay" title="Executar diagnóstico novamente">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="23 4 23 10 17 10"></polyline>
+                    <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                  </svg>
+                  Reexecutar
+                </button>
+                <button class="term-btn" id="btnSkip" title="Exibir resposta completa imediatamente">
+                  Pular efeito
+                </button>
+                <button class="term-btn" id="btnCopy" title="Copiar saída do diagnóstico">
+                  Copiar
+                </button>
+              </div>
+            </div>
+
+            <div class="terminal-body" id="terminalBody" aria-live="polite">
+              <div class="terminal-prompt-line">
+                <span class="prompt-user">sre@aiops-hub</span><span class="prompt-sep">:</span><span class="prompt-path">~/prod</span><span class="prompt-symbol">$</span>
+                <span class="prompt-cmd" id="terminalCommand"></span>
+              </div>
+              <pre class="terminal-output" id="terminalOutput"></pre>
+              <span class="typing-cursor" id="typingCursor" aria-hidden="true"></span>
+            </div>
+
+            <div class="terminal-footer">
+              <span class="term-status" id="terminalStatus">Pronto para análise</span>
+              <span class="term-meta" id="terminalMeta">Modelo simulado: AIOps-SRE-v2</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Boas Práticas -->
+    <section class="section" id="boas-praticas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Governança &amp; Confiabilidade</span>
+          <h2 class="section-title">Boas práticas para adotar IA em produção</h2>
+          <p class="section-subtitle">
+            IA acelera diagnóstico e automação, mas a estabilidade de produção exige controles claros, validação contínua e supervisão humana.
+          </p>
+        </div>
+
+        <div class="practices-grid">
+          <article class="practice-card">
+            <div class="practice-num">01</div>
+            <h3>Human-in-the-loop</h3>
+            <p>
+              Exija aprovação humana antes de aplicar remediações destrutivas ou alterações de infraestrutura em produção. Use a IA como copiloto, não como autoridade única.
+            </p>
+          </article>
+
+          <article class="practice-card">
+            <div class="practice-num">02</div>
+            <h3>Sanitização de Dados e Segredos</h3>
+            <p>
+              Nunca envie chaves de API, senhas, tokens JWT ou dados pessoais (PII) em logs para modelos externos. Implemente filtros automáticos de mascaramento antes da análise.
+            </p>
+          </article>
+
+          <article class="practice-card">
+            <div class="practice-num">03</div>
+            <h3>Validação em Pipeline CI/CD</h3>
+            <p>
+              Todo código Terraform, Ansible ou YAML gerado por IA deve passar por linters, scanners de segurança (Checkov/Trivy), <code>terraform plan</code> e ambiente de staging.
+            </p>
+          </article>
+
+          <article class="practice-card">
+            <div class="practice-num">04</div>
+            <h3>Auditoria e Observabilidade</h3>
+            <p>
+              Registre prompts, diagnósticos sugeridos e comandos executados em trilhas de auditoria para garantir conformidade, aprendizado da equipe e rollback seguro.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#topo" class="brand">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+              <path d="M8 10l2.5 2L8 14"></path>
+              <path d="M13 14h3"></path>
+              <circle cx="17" cy="7" r="1.2" fill="currentColor" stroke="none"></circle>
+            </svg>
+          </span>
+          <span class="brand-text">AI<span class="accent">Ops</span>.Infra</span>
+        </a>
+        <p class="footer-credit">
+          Projeto demonstrativo sobre <strong>IA aplicada à Infraestrutura e DevOps</strong> — desenvolvido em HTML, CSS e JavaScript puros, sem frameworks ou etapa de build.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#casos-de-uso">Casos de Uso</a>
+        <a href="#simulador">Simulador</a>
+        <a href="#boas-praticas">Boas Práticas</a>
+        <a href="#topo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
